@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:12:00.883902+00:00",
+  "generated_at": "2026-12-03T22:05:37.988822+00:00",
   "strategies": [
     {
       "strategy_file": "strategies/evidence_confirmed.json",
@@ -10,7 +10,7 @@
       "holdout_trades": 0,
       "mean_excess_insample_pct": null,
       "mean_excess_holdout_pct": null,
-      "holdout_start": "2025-07-14",
+      "holdout_start": "2025-07-15",
       "embargo_days": 90,
       "do_not_select_using_holdout": true
     },
@@ -22,8 +22,8 @@
       "in_sample_trades": 225,
       "holdout_trades": 68,
       "mean_excess_insample_pct": -0.202,
-      "mean_excess_holdout_pct": 0.875,
-      "holdout_start": "2025-07-14",
+      "mean_excess_holdout_pct": 0.886,
+      "holdout_start": "2025-07-15",
       "embargo_days": 90,
       "do_not_select_using_holdout": true
     },
@@ -35,8 +35,8 @@
       "in_sample_trades": 116,
       "holdout_trades": 35,
       "mean_excess_insample_pct": 0.426,
-      "mean_excess_holdout_pct": 1.44,
-      "holdout_start": "2025-07-14",
+      "mean_excess_holdout_pct": 1.462,
+      "holdout_start": "2025-07-15",
       "embargo_days": 90,
       "do_not_select_using_holdout": true
     }
