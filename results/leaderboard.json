@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:15:44.797972+00:00",
+  "generated_at": "2026-12-11T12:00:20.366875+00:00",
   "strategies": [
     {
       "strategy_file": "strategies/evidence_confirmed.json",
@@ -18,11 +18,11 @@
       "strategy_file": "strategies/relaxed_trend.json",
       "name": "Relaxed Trend",
       "mode": "technical",
-      "all_trades": 304,
+      "all_trades": 305,
       "in_sample_trades": 225,
-      "holdout_trades": 68,
+      "holdout_trades": 69,
       "mean_excess_insample_pct": -0.202,
-      "mean_excess_holdout_pct": 1.03,
+      "mean_excess_holdout_pct": 1.043,
       "holdout_start": "2025-07-21",
       "embargo_days": 90,
       "do_not_select_using_holdout": true
@@ -35,7 +35,7 @@
       "in_sample_trades": 116,
       "holdout_trades": 35,
       "mean_excess_insample_pct": 0.426,
-      "mean_excess_holdout_pct": 1.834,
+      "mean_excess_holdout_pct": 1.91,
       "holdout_start": "2025-07-21",
       "embargo_days": 90,
       "do_not_select_using_holdout": true
