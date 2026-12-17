@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:11:33.709997+00:00",
+  "generated_at": "2026-12-17T03:13:40.488123+00:00",
   "strategies": [
     {
       "strategy_file": "strategies/evidence_confirmed.json",
@@ -10,7 +10,7 @@
       "holdout_trades": 0,
       "mean_excess_insample_pct": null,
       "mean_excess_holdout_pct": null,
-      "holdout_start": "2025-07-25",
+      "holdout_start": "2025-07-26",
       "embargo_days": 90,
       "do_not_select_using_holdout": true
     },
@@ -18,12 +18,12 @@
       "strategy_file": "strategies/relaxed_trend.json",
       "name": "Relaxed Trend",
       "mode": "technical",
-      "all_trades": 305,
+      "all_trades": 306,
       "in_sample_trades": 225,
-      "holdout_trades": 68,
+      "holdout_trades": 69,
       "mean_excess_insample_pct": -0.202,
-      "mean_excess_holdout_pct": 1.177,
-      "holdout_start": "2025-07-25",
+      "mean_excess_holdout_pct": 1.436,
+      "holdout_start": "2025-07-26",
       "embargo_days": 90,
       "do_not_select_using_holdout": true
     },
@@ -35,8 +35,8 @@
       "in_sample_trades": 116,
       "holdout_trades": 35,
       "mean_excess_insample_pct": 0.426,
-      "mean_excess_holdout_pct": 1.883,
-      "holdout_start": "2025-07-25",
+      "mean_excess_holdout_pct": 1.961,
+      "holdout_start": "2025-07-26",
       "embargo_days": 90,
       "do_not_select_using_holdout": true
     }
