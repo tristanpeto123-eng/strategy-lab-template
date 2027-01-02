@@ -33,7 +33,7 @@
     "evidence": {
       "lookback_days": 14
     },
-    "end": "2027-01-01"
+    "end": "2027-01-02"
   },
   "stats": {
     "trades": 0,
